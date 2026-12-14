@@ -2,133 +2,326 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Poppy's Photo Gallery ♡</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+<title>Poppy | Model Portfolio</title>
 
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', sans-serif;
-            background: linear-gradient(135deg, #fff0f6, #f2eaff);
-            color: #59445f;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        header {
-            text-align: center;
-            padding: 55px 20px 35px;
-        }
+body {
+    margin: 0;
+    background: #f8f5f1;
+    color: #38312f;
+    font-family: Georgia, 'Times New Roman', serif;
+}
 
-        header h1 {
-            font-size: clamp(2.3rem, 6vw, 3.5rem);
-            color: #b65f91;
-            margin: 0 0 10px;
-        }
+/* HEADER */
 
-        header p {
-            font-size: 1.1rem;
-            color: #806a88;
-        }
+header {
+    padding: 35px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ded5ce;
+}
 
-        .gallery {
-            max-width: 1150px;
-            margin: auto;
-            padding: 20px 25px 60px;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 25px;
-        }
+.logo {
+    font-size: 1.4rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
 
-        .photo-card {
-            background: white;
-            padding: 12px;
-            border-radius: 18px;
-            box-shadow: 0 5px 18px rgba(120, 75, 120, 0.12);
-            transition: transform 0.25s, box-shadow 0.25s;
-        }
+nav a {
+    color: #6e5d58;
+    text-decoration: none;
+    margin-left: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
 
-        .photo-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 10px 25px rgba(120, 75, 120, 0.2);
-        }
+/* INTRODUCTION */
 
-        .photo-card img {
-            width: 100%;
-            height: 260px;
-            object-fit: cover;
-            border-radius: 12px;
-            display: block;
-        }
+.intro {
+    text-align: center;
+    padding: 85px 20px 55px;
+}
 
-        .photo-card h2 {
-            text-align: center;
-            color: #b65f91;
-            font-size: 1.1rem;
-            margin: 15px 5px 8px;
-        }
+.intro .eyebrow {
+    font-family: Arial, sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: #a47d79;
+    text-transform: uppercase;
+}
 
-        footer {
-            text-align: center;
-            padding: 25px;
-            color: #806a88;
-            font-size: 0.9rem;
-        }
-    </style>
+.intro h1 {
+    font-size: clamp(3.5rem, 9vw, 7rem);
+    font-weight: normal;
+    margin: 15px 0;
+    letter-spacing: 3px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    color: #81716c;
+    font-style: italic;
+}
+
+/* FEATURED PHOTO */
+
+.featured {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.featured img {
+    width: 100%;
+    max-height: 760px;
+    object-fit: cover;
+    display: block;
+}
+
+.feature-caption {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0 45px;
+    color: #806d66;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* PORTFOLIO */
+
+.section-heading {
+    text-align: center;
+    padding: 35px 20px 45px;
+}
+
+.section-heading h2 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #8c7770;
+    font-style: italic;
+}
+
+.gallery {
+    max-width: 1450px;
+    margin: auto;
+    padding: 0 35px 80px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 65px 35px;
+}
+
+.photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #e9dfd9;
+}
+
+.photo h3 {
+    font-size: 1.45rem;
+    font-weight: normal;
+    margin: 17px 0 5px;
+}
+
+.photo p {
+    font-family: Arial, sans-serif;
+    color: #947e76;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* ABOUT */
+
+.about {
+    background: #eee5df;
+    text-align: center;
+    padding: 75px 25px;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    font-weight: normal;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #74635c;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    font-family: Arial, sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: #806d66;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .intro {
+        padding-top: 55px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        padding: 0 18px 55px;
+        gap: 40px;
+    }
+
+    .featured {
+        padding: 0 18px;
+    }
+
+    .feature-caption {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>♡ Poppy's Photo Gallery ♡</h1>
-        <p>A little collection of Poppy's moments.</p>
-    </header>
+<header>
+    <div class="logo">Poppy</div>
 
-    <main class="gallery">
+    <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
 
-        <div class="photo-card">
+<section class="intro">
+    <div class="eyebrow">Pet Model • Professional Napper • Star</div>
+
+    <h1>Poppy.</h1>
+
+    <p>A collection of moments, moods, and personality.</p>
+</section>
+
+<section class="featured">
+    <img
+        src="images/Poppy%20Sees%20You.jpg"
+        alt="Poppy featured portrait">
+
+    <div class="feature-caption">
+        <span>Featured Portrait</span>
+        <span>01 / Poppy Collection</span>
+    </div>
+</section>
+
+<section id="portfolio">
+
+    <div class="section-heading">
+        <h2>The Portfolio</h2>
+        <p>Every pose tells a story.</p>
+    </div>
+
+    <div class="gallery">
+
+        <article class="photo">
             <img src="images/Baby%20Poppy.jpg" alt="Baby Poppy">
-            <h2>Baby Poppy ♡</h2>
-        </div>
+            <h3>Early Beginnings</h3>
+            <p>The Baby Collection</p>
+        </article>
 
-        <div class="photo-card">
-            <img src="images/PXL_20260119_155839772.jpg" alt="Poppy photo">
-            <h2>Poppy's Memories</h2>
-        </div>
+        <article class="photo">
+            <img src="images/Floor%20Poppy.jpg" alt="Poppy on the floor">
+            <h3>Natural Beauty</h3>
+            <p>Casual Editorial</p>
+        </article>
 
-        <div class="photo-card">
-            <img src="images/PXL_20260412_170307549.jpg" alt="Poppy photo">
-            <h2>Sweet Poppy</h2>
-        </div>
+        <article class="photo">
+            <img src="images/PXL_20260119_155839772.jpg" alt="Poppy portrait">
+            <h3>January Sessions</h3>
+            <p>Portrait Collection</p>
+        </article>
 
-        <div class="photo-card">
-            <img src="images/PXL_20260412_170333111.MP.jpg" alt="Poppy photo">
-            <h2>My Favorite Girl</h2>
-        </div>
+        <article class="photo">
+            <img src="images/PXL_20260412_170307549.jpg" alt="Poppy portrait">
+            <h3>Spring Expressions</h3>
+            <p>Spring Collection</p>
+        </article>
 
-        <div class="photo-card">
-            <img src="images/PXL_20260422_053732110.jpg" alt="Poppy photo">
-            <h2>Little Moments</h2>
-        </div>
+        <article class="photo">
+            <img src="images/PXL_20260412_170333111.MP.jpg" alt="Poppy portrait">
+            <h3>Center Stage</h3>
+            <p>Featured Collection</p>
+        </article>
 
-        <div class="photo-card">
+        <article class="photo">
+            <img src="images/PXL_20260422_053732110.jpg" alt="Poppy portrait">
+            <h3>April Moments</h3>
+            <p>Everyday Editorial</p>
+        </article>
+
+        <article class="photo">
             <img src="images/Poppy%20Feet.jpg" alt="Poppy's feet">
-            <h2>Poppy's Feet ♡</h2>
-        </div>
+            <h3>Details</h3>
+            <p>Behind the Scenes</p>
+        </article>
 
-        <div class="photo-card">
+        <article class="photo">
+            <img src="images/Poppy%20Sleep.jpg" alt="Poppy sleeping">
+            <h3>Off Duty</h3>
+            <p>Resting Beauty</p>
+        </article>
+
+        <article class="photo">
             <img src="images/Sleepy%20Poppy.jpg" alt="Sleepy Poppy">
-            <h2>Sleepy Poppy</h2>
-        </div>
+            <h3>Dreaming in Style</h3>
+            <p>Sleepy Collection</p>
+        </article>
 
-    </main>
+    </div>
+</section>
 
-    <footer>
-        Made with ♡ for Poppy
-    </footer>
+<section id="about" class="about">
+    <h2>About Poppy</h2>
+
+    <p>
+        Meet Poppy. A natural in front of the camera,
+        with plenty of personality and a talent for
+        making even the simplest moments memorable.
+        This portfolio is a collection of her life,
+        expressions, and favorite moments.
+    </p>
+</section>
+
+<footer>
+    © POPPY'S PORTFOLIO • MADE WITH LOVE
+</footer>
 
 </body>
 </html>
