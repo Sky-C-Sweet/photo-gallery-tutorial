@@ -1,1 +1,1 @@
-# photo-gallery-tutorial
+# photo-gallery-tutorial.
